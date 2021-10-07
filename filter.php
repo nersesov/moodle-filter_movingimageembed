@@ -116,7 +116,7 @@ class filter_movingimageembed extends moodle_text_filter {
 						config-type="vmpro" flash-path="//e.video-cdn.net/v2/" api-url="//d.video-cdn.net/play"
 						token="'.$token.'">
 					</div>
-					<script src="//e-qa1.video-cdn.net/v2/embed.js"></script>';
+					<script src="//e.video-cdn.net/v2/embed.js"></script>';
 
 		}
 
