@@ -1,0 +1,47 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template filter_movingimageembed/video_div
+
+    MovingImage video div embed template.
+
+    Context variables required for this template:
+    * style - Style attribute content (optional)
+    * uniqueid - Unique ID for the div
+    * videoid - Video ID
+    * playerid - Player ID
+    * token - Security token (optional)
+
+    Example context (json):
+    {
+        "style": "max-width:800px;max-height:450px;",
+        "uniqueid": "mi-player-abc123",
+        "videoid": "123",
+        "playerid": "456",
+        "token": "secure_token_here"
+    }
+}}
+<div{{#style}} style="{{{style}}}"{{/style}}
+     id="{{{uniqueid}}}"
+     mi24-video-player
+     video-id="{{{videoid}}}"
+     player-id="{{{playerid}}}"
+     config-type="vmpro"
+     flash-path="https://e.video-cdn.net/v2/"
+     api-url="https://d.video-cdn.net/play"{{#token}}
+     token="{{{token}}}"{{/token}}>
+</div>

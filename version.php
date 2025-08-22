@@ -20,14 +20,15 @@
  *
  * @package    filter_movingimageembed
  * @copyright  2017 Rainer M�ller
+ * @copyright  2025 lern.link GmbH, Vadym Nersesov
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version        = 2019020101;
+$plugin->version        = 2025052800;
 $plugin->name           = 'movingimage video embed filter';
-$plugin->release        = 'v2.0';
+$plugin->release        = 'v3.0';
 $plugin->maturity       = MATURITY_STABLE;
-$plugin->requires       = 2016120500;
+$plugin->requires       = 2024042200; // Requires Moodle 4.5 or later
 $plugin->component      = 'filter_movingimageembed';

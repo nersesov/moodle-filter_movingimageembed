@@ -20,6 +20,7 @@
  *
  * @package    filter_movingimageembed
  * @copyright  2017 Rainer M�ller
+ * @copyright  2025 lern.link GmbH, Vadym Nersesov
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
@@ -33,16 +34,6 @@ if ($ADMIN->fulltree) {
                  get_string('movingimageURL_desc', 'filter_movingimageembed'),
 				         'https://e.video-cdn.net/video',
                  PARAM_RAW_TRIMMED));
-
-  // Provide dropdown selection for embedding method (iFrame or div)
-  $settings->add(new admin_setting_configselect('filter_movingimageembed/embedstyle',
-				         get_string('embedstyle', 'filter_movingimageembed'),
-                 get_string('embedstyle_desc', 'filter_movingimageembed'),
-				         '1',
-        				 array(
-        				 	 '0' => get_string('div', 'filter_movingimageembed'),
-        				 	 '1' => get_string('iframe', 'filter_movingimageembed')
-        				 )));
 
   // Provide numeric input for player width
   $settings->add(new admin_setting_configtext('filter_movingimageembed/playerwidth',

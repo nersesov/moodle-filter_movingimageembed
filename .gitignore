@@ -1,0 +1,8 @@
+# Moodle build artifacts
+/node_modules/
+/vendor/
+.DS_Store
+*.log
+# Moodle caches (if any packaged during dev)
+/localcache/
+/cache/

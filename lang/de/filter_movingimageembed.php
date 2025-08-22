@@ -20,16 +20,14 @@
  *
  * @package    filter_movingimageembed
  * @copyright  2017 Rainer M�ller
+ * @copyright  2025 lern.link GmbH, Vadym Nersesov
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 $string['filtername'] = 'movingimage Video-Einbettung';
 $string['filtername_help'] = 'Ersetze movingimage Video-URL durch eingebetteten Video-Player';
+$string['videoplayer'] = 'movingimage Video-Player';
 $string['configfilter'] = 'Konfiguration von movingimage Video Filter';
-$string['embedstyle'] = 'Einbettungs-Methode:';
-$string['embedstyle_desc'] = 'Definieren Sie die Einbettungs-Methode von Videos in Moodle. Einbettungen per "div" können zu JavaScript-Konflikten führen.';
-$string['iframe'] = 'iFrame';
-$string['div'] = '<div>-Element';
 $string['playerwidth'] = 'Breite';
 $string['playerwidth_desc'] = 'Breite des Players in Pixeln (0 = automatisch)';
 $string['playerheight'] = 'Höhe';
@@ -37,4 +35,4 @@ $string['playerheight_desc'] = 'Höhe des Players in Pixeln (0 = automatisch)';
 $string['movingimageURL'] = 'URL';
 $string['movingimageURL_desc'] = 'Base-URL der movingimage Video-Links, z.B. https://e.video-cdn.net/video';
 $string['secret'] = 'Shared-Secret';
-$string['secret_desc'] = 'Shared-Secret für tokengeschützte Videoauslieferung (optional). Nur verfügbar bei Einbettung als "div"-Element';
+$string['secret_desc'] = 'Shared-Secret für tokengeschützte Videoauslieferung (optional).';

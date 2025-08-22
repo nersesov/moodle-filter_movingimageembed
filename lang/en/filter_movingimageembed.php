@@ -20,16 +20,14 @@
  *
  * @package    filter_movingimageembed
  * @copyright  2017 Rainer M�ller
+ * @copyright  2025 lern.link GmbH, Vadym Nersesov
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-$string['filtername'] = 'movingimage video embedding';
+$string['filtername'] = 'movingimage Video Filter';
+$string['videoplayer'] = 'movingimage video player';
 $string['filtername_help'] = 'Substitute movingimage video URLs to embed video players';
 $string['configfilter'] = 'Configuration for movingimage video filter';
-$string['embedstyle'] = 'Embed method:';
-$string['embedstyle_desc'] = 'Specify how the video player shall be embedded into your Moodle elements. Embedding via "div" can cause JavaScript conflicts.';
-$string['iframe'] = 'iFrame';
-$string['div'] = '<div> element';
 $string['playerwidth'] = 'Width';
 $string['playerwidth_desc'] = 'Width of player in px (0 = automatic)';
 $string['playerheight'] = 'Height';
@@ -37,4 +35,4 @@ $string['playerheight_desc'] = 'Height of player in px (0 = automatic)';
 $string['movingimageURL'] = 'URL';
 $string['movingimageURL_desc'] = 'Base URL of movingimage video links, e.g. https://e.video-cdn.net/video';
 $string['secret'] = 'Shared secret';
-$string['secret_desc'] = 'Shared secret for token protected video delivery (optional). Only available for embedding via "div" element';
+$string['secret_desc'] = 'Shared secret for token-protected video delivery (optional).';
