@@ -26,7 +26,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version        = 2026061700;
+$plugin->version        = 2026061703;
 $plugin->name           = 'movingimage video embed filter';
 $plugin->release        = 'v3.0';
 $plugin->maturity       = MATURITY_STABLE;

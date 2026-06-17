@@ -151,14 +151,19 @@ class text_filter extends \moodle_text_filter {
             return '';
         }
 
-        // Get config settings.
-        $width = $this->get_movingimage_option('playerwidth');
-        $height = $this->get_movingimage_option('playerheight');
+        // Get the configured player dimensions, falling back to sensible defaults.
+        $width = (int) $this->get_movingimage_option('playerwidth');
+        $height = (int) $this->get_movingimage_option('playerheight');
+        $actualwidth = ($width > 0) ? $width : 640;
 
-        // Create style content with proper dimensions.
-        $actualwidth = ($width != '0' && !empty($width)) ? $width : '800';
-        $actualheight = ($height != '0' && !empty($height)) ? $height : '450';
-        $style = 'width:' . $actualwidth . 'px;height:' . $actualheight . 'px;';
+        // Build a responsive aspect ratio for the container. When no explicit
+        // height is configured, default to 16:9 so the player keeps the most
+        // common video proportions without letterboxing.
+        if ($height > 0) {
+            $aspectratio = $actualwidth . ' / ' . $height;
+        } else {
+            $aspectratio = '16 / 9';
+        }
 
         // Get shared secret for token generation.
         $sharedsecret = $this->get_movingimage_option('secret');
@@ -178,9 +183,8 @@ class text_filter extends \moodle_text_filter {
         $context = [
             'src' => $iframeurl,
             'videoid' => $settings['video-id'],
-            'style' => $style,
-            'width' => (string)$actualwidth,
-            'height' => (string)$actualheight,
+            'maxwidth' => (string) $actualwidth,
+            'aspectratio' => $aspectratio,
         ];
 
         return $OUTPUT->render_from_template('filter_movingimageembed/video_iframe', $context);

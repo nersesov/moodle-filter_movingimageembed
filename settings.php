@@ -46,7 +46,7 @@ if ($ADMIN->fulltree) {
   $settings->add(new admin_setting_configtext('filter_movingimageembed/playerheight',
 				         get_string('playerheight', 'filter_movingimageembed'),
                  get_string('playerheight_desc', 'filter_movingimageembed'),
-				         '360',
+				         '0',
 				         PARAM_RAW_TRIMMED));
 
   // Provide masked text input for shared secret for player token calculation
