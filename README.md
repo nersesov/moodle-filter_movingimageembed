@@ -14,14 +14,17 @@ Configuration
 - Site administration → Plugins → Filters → movingimage video embedding
 - Settings:
   - Base URL (e.g. https://e.video-cdn.net/video)
-  - Player width/height (0 for automatic)
+  - Maximum width (caps the player width; the player scales responsively
+    down to fit narrower containers)
+  - Height (optional; leave empty or 0 to use the standard 16:9 ratio)
 
 Notes
 - Embedding is iframe-only.
-- Width/height are applied via attributes and inline style; theme CSS can still override.
+- The player is responsive: it never exceeds the configured maximum width
+  and shrinks to fit its container, defaulting to a 16:9 aspect ratio.
 
 Releases
-- Version: v3.0 (2025052800)
+- Version: v3.0 (2026061703)
 - Maturity: stable
 
 Support
